@@ -28,6 +28,28 @@
 
 [!Djeddi et al. 1998]() used Fraser filtering of VLF-EM data to characterize dimensions of subsurface structures to determine depths and extent of fracture zones. 
 
+## Processing by Dataset
+
+### LiDAR DEM (2m)
+
+* Mosaic
+* Hillshade 90 Azimuth
+* Hillshade 135 Azimuth
+* Hillshade 180 Azimuth
+* Hillshade 225 Azimuth
+* Hillshade 275 Azimuth
+* Hillshade 315 Azimuth (+ 2nd interpreter)
+
+### NED DEM (30m)
+
+* Mosaic
+* Hillshade 90 Azimuth
+* Hillshade 135 Azimuth
+* Hillshade 180 Azimuth
+* Hillshade 225 Azimuth
+* Hillshade 275 Azimuth
+* Hillshade 315 Azimuth 
+
 ## Things to Learn About
 
 * Coincidence Analysis 
@@ -40,4 +62,24 @@
 > can be used to detect moisture changes attributed to lineaments influencing the shallow hydrology in the karst
 
 $NDMI = \frac{B4 - B5}{B4 + B5}$ or $\frac{IR - SWIR}{IR - SWIR}$
+
+
+# [Villata Echeverria et al., 2022](https://www.mdpi.com/2072-4292/14/21/5400)
+
+RADI - Radius of filtering pixels
+
+> represents the smallest level of detail that will be detected in the input image. With this parameter, we establish the minimum length at which linearities will be detected. The value assigned to this parameter depends significantly on the image resolution and the working scale.  
+
+GTHR - Threshold for edge gradient in pixels
+
+LTHR - threshold for curve length in pixels
+
+> GTHR and LTHR influence the number and length of the lines. The GTHR parameter is responsible for edge detection by thresholding the image [46]. This threshold value represents the minimum value (in terms of color) at which changes between two levels or a grayscale with high contrast will be recognized. This value should be in the range of 0 to 255.
+
+FTHR - threshold for line--fitting error in pixels
+
+ATHR - threshold for angular difference in degrees
+
+DTHR - the threshold for linking distance in pixels
+
 
