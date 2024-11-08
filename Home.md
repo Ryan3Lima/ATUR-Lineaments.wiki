@@ -1,0 +1,1 @@
+[Alanso-Contes 2011](https://digitalcommons.mtu.edu/etds/309) _**Lineament mapping for groundwater exploration using remotely sensed imagery in karst terrain: Rio Tanama and Rio de Arecibo basins in the northern karst of of Puerto Rico**_ 
