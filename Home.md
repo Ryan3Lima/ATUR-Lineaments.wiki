@@ -39,5 +39,5 @@
 **NDMI** = Normalized Difference Moisture Index
 > can be used to detect moisture changes attributed to lineaments influencing the shallow hydrology in the karst
 
-$NDMI = \frac{B4 - B5}{B4 + B5}$ or \frac{IR - SWIR}{IR - SWIR}
+$NDMI = \frac{B4 - B5}{B4 + B5}$ or $\frac{IR - SWIR}{IR - SWIR}$
 
