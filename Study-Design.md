@@ -3,10 +3,13 @@ Examine two study areas where detailed geologic mapping (at least 1:50,000 resol
 
 Research Questions:
 
-* How accurately can lineaments be identified from 1, 10 and 30 meter DEMs in Arizona
-* Does Topographic Position Index improve lineament identification.
-* What parameters are best in PCI geomatica
-* are their ways to improve lineament detection with Deep Learning 
+1.  How accurately can lineaments be identified from 1, 10 and 30 meter DEMs in Arizona
+
+2.  Does Topographic Position Index improve lineament identification.
+
+3. What parameters are best in PCI geomatica
+
+4. Are their ways to improve lineament detection with Deep Learning 
 
 
 * Flowline [len, orientation, startX, startY, endX, endY, centralX, centralY]
@@ -38,3 +41,53 @@ Workflow testing:
 4. PCI vs ArcGIS Deep Learning vs other method
 
 
+Tools:
+
+TPI tool 1m
+TPI tool 10m
+TPI tool 30m
+
+
+Organization:
+
+ArcGIS Project: ATUR-Lineaments-NAZ
+
+Geodatabases: 
+* ATUR-Lineaments-NAZ
+* SCSA_scratch
+* SCSA_out
+* LMSA_scratch
+* LMSA_out
+
+Folders:
+
+ATUR-Lineaments-NAZ
+
+SCSA_10m
+--|Tiles
+--|Mosaic
+--|TPI
+--|PCI
+
+SCSA_30m
+--|Mosaic
+--|TPI
+--|PCI
+
+LMSA_30m
+--|Mosaic
+--|TPI
+--|PCI
+
+LMSA_10m
+--|Tiles
+--|Mosaic
+--|TPI
+--|PCI
+
+LMSA_1m
+--|SCSA1m_tiles_list.csv
+--|Tiles
+--|Mosaic
+--|TPI
+--|PCI
