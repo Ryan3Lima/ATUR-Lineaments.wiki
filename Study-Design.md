@@ -9,25 +9,25 @@ Research Questions:
 * are their ways to improve lineament detection with Deep Learning 
 
 
-Flowline [len, orientation, startX, startY, endX, endY, centralX, centralY]
-Fault [len, orientation, startX, startY, endX, endY, centralX, centralY]
-Contact [len, orientation, startX, startY, endX, endY, centralX, centralY]
-Roads [len, orientation, startX, startY, endX, endY, centralX, centralY]
+* Flowline [len, orientation, startX, startY, endX, endY, centralX, centralY]
+* Fault [len, orientation, startX, startY, endX, endY, centralX, centralY]
+* Contact [len, orientation, startX, startY, endX, endY, centralX, centralY]
+* Roads [len, orientation, startX, startY, endX, endY, centralX, centralY]
 
 LMSA - Lake Mary Study Area
 
-LMD1 NED_1m
-LMD10 NED_10m
-LMD30 NED_30m
-LMDS30 SRTM_30m
+* LMD1 NED_1m
+* LMD10 NED_10m
+* LMD30 NED_30m
+* LMDS30 SRTM_30m
 
 
 
 SCSA - Sycamore Canyon Study Area 
 
-SCD10 NED_10m
-SCD30 NED_30m
-SCDS30  SRTM_30m
+* SCD10 NED_10m
+* SCD30 NED_30m
+* SCDS30  SRTM_30m
 
 
 
